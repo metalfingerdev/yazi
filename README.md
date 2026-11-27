@@ -1,6 +1,6 @@
 # yazi
 
-One `yazi.toml`: the `[opener]` rules for yazi, which opens text files in Neovim (`nvim` must be on `PATH`).
+One `yazi.toml` with yazi's `[opener]` rules. Text files open in Neovim, so `nvim` must be on `PATH`.
 
 Normally deployed as a flake input (`flake = false`) by
 [nixos-dotfiles](https://github.com/metalfingerdev/nixos-dotfiles), which links it read-only to
@@ -8,7 +8,7 @@ Normally deployed as a flake input (`flake = false`) by
 
 ## Without NixOS
 
-Clone it into the XDG config dir, or clone elsewhere and symlink it (or copy the files):
+Clone it into the XDG config dir, or clone it elsewhere and symlink or copy it:
 
 ```sh
 git clone https://github.com/metalfingerdev/yazi.git "${XDG_CONFIG_HOME:-$HOME/.config}/yazi"
